@@ -1,0 +1,4 @@
+comparison	overlapping_genes	jaccard_index
+featureCounts vs Kallisto	93.25	0.873732878405776
+Provided vs featureCounts	94	0.886876422231739
+Provided vs Kallisto	96.5	0.932501155802127

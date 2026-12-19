@@ -1,0 +1,13 @@
+biological_sample	comparison	top_n	overlapping_genes	jaccard_index
+N61311_untreated	Provided vs featureCounts	100	93	0.869158878504673
+N61311_untreated	Provided vs Kallisto	100	97	0.941747572815534
+N61311_untreated	featureCounts vs Kallisto	100	92	0.851851851851852
+N61311_dex	Provided vs featureCounts	100	95	0.904761904761905
+N61311_dex	Provided vs Kallisto	100	95	0.904761904761905
+N61311_dex	featureCounts vs Kallisto	100	93	0.869158878504673
+N61311_albuterol	Provided vs featureCounts	100	94	0.886792452830189
+N61311_albuterol	Provided vs Kallisto	100	97	0.941747572815534
+N61311_albuterol	featureCounts vs Kallisto	100	93	0.869158878504673
+N052611_untreated	Provided vs featureCounts	100	94	0.886792452830189
+N052611_untreated	Provided vs Kallisto	100	97	0.941747572815534
+N052611_untreated	featureCounts vs Kallisto	100	95	0.904761904761905
