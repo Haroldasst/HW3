@@ -1,0 +1,24 @@
+# Provided dataset
+/data/DEG_data_lung_V3.tsv
+
+# Large sequencing files
+*.fastq
+*.fastq.gz
+*.fq
+*.fq.gz
+*.bam
+*.sam
+*.cram
+
+# R temporary files
+.Rhistory
+.RData
+.Rproj.user/
+
+# System files
+.DS_Store
+
+# Temporary files
+*.tmp
+*.log
+EOF
