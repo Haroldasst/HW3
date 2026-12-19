@@ -1,0 +1,5 @@
+sample_id	library_size	genes_count_ge_1	genes_count_ge_10
+N61311_untreated	18846932	26986	15657
+N61311_dex	17247681	26967	15180
+N61311_albuterol	18660205	27734	15745
+N052611_untreated	23407145	28851	16417

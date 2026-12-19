@@ -1,0 +1,2 @@
+total_mapping_pairs	entrez_with_multiple_ensembl	ensembl_with_multiple_entrez	one_to_one_pairs	provided_genes_with_one_to_one_mapping	matched_in_featurecounts	matched_in_kallisto	common_genes_all_three_matrices
+31282	1975	413	25101	25101	24966	24970	24966
